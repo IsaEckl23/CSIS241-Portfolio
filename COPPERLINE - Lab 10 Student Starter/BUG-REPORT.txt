@@ -1,0 +1,28 @@
+COPPERLINE / LAB 10 DEBUG REPORT
+
+BUG 1 — CRASH
+Expected behavior: Script runs
+What actually happened (Console): Uncaught TypeError crash
+Cause: Assignment to constant variable
+Smallest fix: script.js:10 const changed to let
+Retest result: Script runs
+
+BUG 2 — WRONG RESULT
+Expected behavior: Efficiency: 80%
+What actually happened (Console): Efficiency: 125%
+Cause: Division flipped
+Smallest fix: script.js:13 flip numerator and denominator
+Retest result: Efficiency: 80%
+
+PROFICIENT — MANUAL ACCESSIBILITY CHECKS
+Check + how you tested                  Result (pass / issue, with evidence)
+1. Keyboard reachability of the three mode buttons: Check - tabbed through buttons, Result - pass
+2. Visible keyboard focus: Check - tabbed through buttons, Result - pass
+3. Machine diagram alternative text: Check - removed link, Result - no alt text, see line 36
+4. Heading order: Check - checked code, Result - pass
+
+ADVANCED — CONTROL BUTTON TESTS
+Eco click: expected / actual: ECO MODE 45 MW / ECO MODE 45 MW
+Standard click: expected / actual: STANDARD MODE 72 MW / STANDARD MODE 72 MW
+Overclock click: expected / actual: OVERCLOCK MODE 112 MW / OVERCLOCK MODE 112 MW
+Switch modes without refreshing: expected / actual: Mode switches / Mode switches

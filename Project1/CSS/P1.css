@@ -1,0 +1,105 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.head-img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+/* UX TARGET | Aesthetic | Sev 1 | Evidence: Navbar doesn't grow with text |
+Plan: Add adaptive navbar height | Why: Makes navbar look better in smaller widths |
+Test: Re-size window to see if text is encapsulated | Baseline: Not scaling |
+After: Navbar chages height with text */
+.navbar {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 100%;
+    /* height: 2rem; */
+    height: fit-content;
+    padding: 5px;
+    border-bottom: 2px darkslategrey solid;
+    margin-top: -4px;
+    background-color: lightsteelblue;
+}
+
+.navbar a:hover {
+    color: blue;
+    font-size: larger;
+    padding: 1px;
+    border: 2px blue solid;
+}
+
+/* UX TARGET | Accessibility | Sev 3 | Evidence: No focus changes |
+Plan: Add focus changes | Why: Users know where they are when tabbing |
+Test: Tab through page | Baseline: Nothing | After: Tabbing adds focus changes */
+.navbar a:focus {
+    color: blue;
+    font-size: larger;
+    padding: 1px;
+    border: 2px blue solid;
+}
+
+.gen {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 1rem;
+    padding: 1rem;
+    border: 2px darkslategrey solid;
+    margin: 2rem;
+    background-color: lightsteelblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.gen h3 {
+    text-align: center;
+}
+
+.gen-desc {
+    display: block;
+    grid-column: span 2;
+    grid-row: span 2;
+    height: fit-content;
+    padding: 1rem;
+    border: 2px darkslategrey solid;
+    background-color: white;
+    line-height: 25px;
+}
+
+.gen-spec {
+    display: block;
+    grid-column: span 2;
+    padding: 1rem;
+    padding-left: 2rem;
+    border: 2px darkslategrey solid;
+    background-color: white;
+    line-height: 25px;
+}
+
+.gen-img {
+    display: block;
+    grid-row: span 3;
+    width: 100%;
+    padding: 0;
+    border: 2px darkslategrey solid;
+    margin: auto;
+}
+
+#C3 {
+    background-color: mediumseagreen;
+}
+
+form {
+    display: block;
+    width: fit-content;
+    margin: 2rem;
+    border: 2px darkslategrey solid;
+    padding: 1rem;
+    background-color: lightsteelblue;
+}

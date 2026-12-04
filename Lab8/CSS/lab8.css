@@ -1,0 +1,25 @@
+.box {
+    display: flex;
+    background-color: lightpink;
+    text-align: center;
+    border: 2px mediumvioletred solid;
+}
+
+.grid {
+    display: grid;
+    width: 90%;
+    max-width: 1200px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 376px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
