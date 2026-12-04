@@ -3,18 +3,18 @@ Repository of all CSIS 241 work
 
 # Inventory
 ## Labs
-1. lab1.html - saved
-2. Amazon.html - saved
-3. Lab3 - saved
-4. Incorporated - Project1
-5. Incorporated - Project1
-6. Incorporated - Project1
-7. Incorporated - Project1
-8. Lab8 - saved
-9. Lab9 - saved
-10. COPPERLINE - Lab 10 Student Starter - saved
-11. domsday-practice - saved
+1. Saved
+2. Saved
+3. Saved
+4. Incorporated
+5. Incorporated
+6. Incorporated
+7. Incorporated
+8. Saved
+9. Saved
+10. Saved
+11. Saved
 ## Projects
-1. Project1 - saved
-2. Project2 - unavalible
-3. CSIS241-Final - linked only
+1. Saved
+2. Unavalible
+3. Linked only
