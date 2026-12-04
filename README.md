@@ -3,7 +3,7 @@ Repository of all CSIS 241 work
 
 # Inventory
 ## Labs
-1. Index.html - saved
+1. lab1.html - saved
 2. Amazon.html - saved
 3. Lab3 - saved
 4. Incorporated - Project1
