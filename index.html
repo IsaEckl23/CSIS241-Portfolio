@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My CSIS 241 Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>My Web Portfolio</h1>
+  <p>Things I made and improved this semester.</p>
+  <nav class="filters" aria-label="Portfolio filters">
+    <button type="button" data-filter="all">All</button>
+    <button type="button" data-filter="labs">Labs</button>
+    <button type="button" data-filter="projects">Projects</button>
+    <button type="button" data-filter="favorites">Favorites</button>
+  </nav>
+
+  <section class="cards">
+    <article class="pcard" data-type="projects" data-favorite="true">
+      <h2>Project 1: Course site</h2><p>Corvette information</p>
+      <p>Includes: Lab 4 - Intro to CSS, Lab 5 - Boxes, Lab 6 - Grids, Lab 7 - Heuristics</p>
+      <a href="Project1/Pages/page1.html">View site</a>
+    </article>
+    <article class="pcard" data-type="projects" data-favorite="true">
+      <h2>Final Project: Course site</h2><p>Mock JDM Storefront</p>
+      <p>Partnered project: I worked on parts.html, partscript.js, and some CSS</p>
+      <a href="https://github.com/IsaEckl23/CSIS241-Final">View site</a>
+    </article>
+    <article class="lcard" data-type="labs" data-favorite="false">
+      <h2>Lab 1: Course site</h2><p>Intro to HTML</p>
+      <a href="lab1.html">View site</a>
+    </article>
+    <article class="lcard" data-type="labs" data-favorite="false">
+      <h2>Lab 2: Course site</h2><p>Images</p>
+      <a href="lab2.html">View site</a>
+    </article>
+    <article class="lcard" data-type="labs" data-favorite="true">
+      <h2>Lab 3: Course site</h2><p>Tables and Forms</p>
+      <a href="Lab3/Pages/Lab3.html">View site</a>
+    </article>
+    <article class="lcard" data-type="labs" data-favorite="false">
+      <h2>Lab 8: Course site</h2><p>Responsive Design</p>
+      <a href="Lab8/Pages/lab8.html">View site</a>
+    </article>
+    <article class="lcard" data-type="labs" data-favorite="true">
+      <h2>Lab 9: Course site</h2><p>Audio, Video, and Iframe</p>
+      <a href="Lab9/Pages/lab9.html">View site</a>
+    </article>
+    <article class="lcard" data-type="labs" data-favorite="false">
+      <h2>Lab 10: Course site</h2><p>Intro to JavaScript</p>
+      <a href="COPPERLINE - Lab 10 Student Starter/index.html">View site</a>
+    </article>
+    <article class="lcard" data-type="labs" data-favorite="false">
+      <h2>Lab 11: Course site</h2><p>Scripting and GitHub</p>
+      <a href="domsday-practice/index.html">View site</a>
+    </article>
+  </section>
+</main>
+</body>
+</html>
+
+<!-- card.dataset.favorite === "true"; -->
